@@ -5,6 +5,17 @@
 <br/><img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="600" alt="snake animation"/>
 <br/><br/>
 
+
+
+
+
+
+
+<div align="center">
+  <img src="Architecture Diagram.png" width="800" alt="Architecture Diagram"/>
+</div>
+
+
 <!-- Badges Row 1 -->
 Live Demo
   
@@ -664,5 +675,6 @@ Issues
 
 
 
-#   L o o p _ H a c k a t h o n  
+#   L o o p _ H a c k a t h o n 
+ 
  
